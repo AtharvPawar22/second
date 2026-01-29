@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, maximum-scale=1.0">
+    <title>Treasure Hunt - Clue 2</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Instrument+Sans:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Screen 1: Welcome -->
+    <section class="screen active" id="screen0">
+        <div class="content-wrapper center-mode">
+            <div class="treasure-intro">
+                <div class="treasure-icon">✦</div>
+                <span class="eyebrow">treasure hunt</span>
+                <h1 class="main-headline">
+                    <span class="line">Clue</span>
+                    <span class="line accent">Two</span>
+                </h1>
+                <p class="soft-text">The adventure continues...</p>
+
+                <button class="btn btn-primary btn-glow" id="startBtn">
+                    <span>Reveal the clue</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Screen 2: Second Clue -->
+    <section class="screen" id="screen1">
+        <div class="content-wrapper center-mode">
+            <div class="clue-card">
+                <div class="clue-number">Clue 2</div>
+                <div class="clue-content">
+                    <p class="clue-line">Go where the air feels calm and light,</p>
+                    <p class="clue-line">A chilly stop that feels just right.</p>
+                    <p class="clue-line highlight">Ask for brownie burst, our favourite kind,</p>
+                    <p class="clue-line highlight">Share a sweet spoon, just you and me entwined.</p>
+                    <p class="clue-line spacer"></p>
+                    <p class="clue-line">Then look around, you're sure to find</p>
+                    <p class="clue-line">The next little clue, hiding near,</p>
+                    <p class="clue-line accent">Waiting once the smiles appear.</p>
+                </div>
+                <div class="clue-footer">
+                    <button class="btn btn-ghost" id="learnMoreBtn">
+                        <span>Learn more</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Screen 3: Password -->
+    <section class="screen" id="screen2">
+        <div class="content-wrapper center-mode">
+            <div class="clue-card">
+                <div class="lock-icon">✧</div>
+                <h2 class="card-title">Almost there...</h2>
+                <p class="card-text">Once you figure out the clue,<br>ask Atharv for the password</p>
+
+                <div class="password-input-wrapper">
+                    <input type="text" id="passwordInput" class="password-input" placeholder="Enter password"
+                        autocomplete="off" autocapitalize="off">
+                </div>
+
+                <p class="error-message" id="errorMessage">That's not it, try again</p>
+
+                <button class="btn btn-primary" id="submitPasswordBtn">
+                    <span>Unlock</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Screen 4: Success -->
+    <section class="screen" id="screen3">
+        <div class="content-wrapper center-mode">
+            <div class="clue-card success-card">
+                <div class="success-icon">♡</div>
+                <h2 class="card-title">Next step</h2>
+                <p class="success-message">First Brownie Burst<br>and then clue</p>
+                <div class="success-footer">
+                    <span class="hint">♡</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
